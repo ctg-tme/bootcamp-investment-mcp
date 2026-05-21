@@ -1,6 +1,9 @@
 # Webex Finance MCP Server
 
-MCP server for the Webex Financial Group bootcamp investment advisor lab. It exposes stock market, portfolio, and order-management tools for a Webex AI Agent through FastMCP using Streamable HTTP.
+MCP server for the Webex CX Partner Bootcamp 2026. It exposes stock market, portfolio, and order-management tools for a Webex AI Agent through FastMCP using Streamable HTTP.
+
+Lab Details: 
+https://cx-partner.github.io/bootcamp2026/labs/lab4_ai_agent_transfer/
 
 This public-ready version keeps Airtable credentials on the MCP server. The AI Agent no longer needs to pass `airtable_base_id` or `airtable_api_key` in tool calls.
 
